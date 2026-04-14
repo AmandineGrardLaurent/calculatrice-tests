@@ -141,3 +141,10 @@ def test_division_should_return_none_with_zero_division():
     operation = "5.5 / 0"
     expected_value = None
     assert sut.division(operation) == expected_value
+    
+
+def test_division_should_return_zero_division_error():
+    sut = Operators()
+    operation = " 0 / 0 / 5 "
+    with pytest.raises(TypeError):
+        sut.division(operation)
