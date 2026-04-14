@@ -123,8 +123,25 @@ class Operators:
             Makes the division calculation.
         """
         self.result = float(self.numbers[0])
-        for i in range(1, len(self.numbers)):
-            try:
+
+        # Code initial
+        # for i in range(1, len(self.numbers)):
+        #     try:
+        #         self.result /= float(self.numbers[i])
+        #     except ZeroDivisionError:
+        #         self.result = None
+
+        # Solution 1
+        # for i in range(1, len(self.numbers)):
+        #     try:
+        #         self.result /= float(self.numbers[i])
+        #     except ZeroDivisionError:
+        #         self.result = None
+        #         break
+
+        # Solution 2
+        try:
+            for i in range(1, len(self.numbers)):
                 self.result /= float(self.numbers[i])
-            except ZeroDivisionError:
+        except ZeroDivisionError:
                 self.result = None
