@@ -2,7 +2,7 @@ import pytest
 
 from calculate.operators import Operators
 
-
+# décorateur qui permet de lancer le même test avec plusieurs données.
 @pytest.mark.parametrize("calculation, result",
     [("5.5 + 10", 15.5), ("2 + 2 + 10", 14), ("4.8 + 5", 9.8)])
 def test_should_make_addition(calculation, result):
