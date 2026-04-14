@@ -124,6 +124,13 @@ class Operators:
         """
         self.result = float(self.numbers[0])
 
+        # Code initial
+        # for i in range(1, len(self.numbers)):
+        #     try:
+        #         self.result /= float(self.numbers[i])
+        #     except ZeroDivisionError:
+        #         self.result = None
+
         # Solution 1
         # for i in range(1, len(self.numbers)):
         #     try:
